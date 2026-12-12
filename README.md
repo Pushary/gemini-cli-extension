@@ -1,6 +1,6 @@
 # Pushary for Gemini CLI
 
-Answer Gemini CLI from your phone, and get a push when a long task finishes or fails. Turn on calls (beta) to have Pushary ring you when you miss a question.
+Answer Gemini CLI from your phone, and get a push when a long task finishes or fails. Turn on calls to have Pushary ring you when you miss a question.
 
 Built for Gemini CLI. The same Pushary account also covers Claude Code, Codex, Cursor, Hermes and OpenCode.
 
@@ -14,7 +14,7 @@ Built for Gemini CLI. The same Pushary account also covers Claude Code, Codex, C
 
 - **Can I answer Gemini CLI from my phone?** Yes. Install this extension and run `/mcp auth pushary`. When Gemini needs a decision, it asks you through Pushary and carries on with your answer.
 - **Can I approve Gemini CLI's shell commands from my phone?** Yes, with Pushary's hooks. This extension only lets Gemini ask. Run `npx -y pushary@latest setup` once and commands and edits wait for your Approve or Deny.
-- **Can Gemini CLI call my phone when it needs an approval?** Yes, on any paid plan; calls are in beta. Turn on calls and confirm your number. If you miss the push, Pushary calls, reads the request and sends your spoken answer back.
+- **Can Gemini CLI call my phone when it needs an approval?** Yes, on any paid plan. Turn on calls and confirm your number. If you miss the push, Pushary calls, reads the request and sends your spoken answer back.
 - **Is it free?** The extension is MIT. Phone delivery needs a Pushary plan, from $9.99 a month on the web. New customers start with a 3-day trial, card required.
 
 When Gemini CLI needs a decision, Pushary sends the question to your phone. Miss the push with calls enabled and Pushary can ring you. Give your answer and Gemini CLI continues in the same session.
