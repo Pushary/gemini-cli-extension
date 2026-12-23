@@ -14,7 +14,7 @@ Built for Gemini CLI. The same Pushary account also covers Claude Code, Codex, C
 
 - **Can I answer Gemini CLI from my phone?** Yes. Install this extension and run `/mcp auth pushary`. When Gemini needs a decision, it asks you through Pushary and carries on with your answer.
 - **Can I approve Gemini CLI's shell commands from my phone?** Yes, with Pushary's hooks. This extension only lets Gemini ask. Run `npx -y pushary@latest setup` once and commands and edits wait for your Approve or Deny.
-- **Can Gemini CLI call my phone when it needs an approval?** Yes, on any paid plan. Turn on calls and confirm your number. If you miss the push, Pushary calls, reads the request and sends your spoken answer back.
+- **Can Gemini CLI call my phone when it needs an approval?** Yes, on Agent, Agent Pro and Team. Turn on calls and confirm your number. If you miss the push, Pushary calls, reads the request and sends your spoken answer back.
 - **Is it free?** The extension is MIT. Phone delivery needs a Pushary plan, from $9.99 a month on the web. New customers start with a 3-day trial, card required.
 
 When Gemini CLI needs a decision, Pushary sends the question to your phone. Miss the push with calls enabled and Pushary can ring you. Give your answer and Gemini CLI continues in the same session.
@@ -62,8 +62,8 @@ Each plan starts with a 3-day trial for new customers. During the trial, Agent, 
 | Plan | Price | What you get |
 | --- | --- | --- |
 | [Agent](https://pushary.com/pricing?utm_source=github&utm_medium=oss-adapter&utm_campaign=gemini-cli-extension&utm_content=readme) | $9.99 a month | One person and every AI agent they run. Approve, deny or answer from your phone or Mac. 10 call minutes a month. |
-| [Agent Pro](https://pushary.com/pricing?utm_source=github&utm_medium=oss-adapter&utm_campaign=gemini-cli-extension&utm_content=readme) | $19.99 a month | Everything in Agent, plus unlimited notifications, budgets and priority support. 20 call minutes a month. |
-| [Team](https://pushary.com/teams?utm_source=github&utm_medium=oss-adapter&utm_campaign=gemini-cli-extension&utm_content=readme) | $59 a month for 5 people, $12 for each extra person | Each person gets their own agent’s questions. On supported hooks, route a step such as a production deploy to the teammate who approves it. See who answered in the shared record. Includes export and 60 shared call minutes a month. |
+| [Agent Pro](https://pushary.com/pricing?utm_source=github&utm_medium=oss-adapter&utm_campaign=gemini-cli-extension&utm_content=readme) | $19.99 a month | Everything in Agent, plus unlimited notifications, budgets, CSV or JSON export and priority support. 20 call minutes a month. |
+| [Team](https://pushary.com/teams?utm_source=github&utm_medium=oss-adapter&utm_campaign=gemini-cli-extension&utm_content=readme) | $59 a month for 5 people, $12 for each extra person | Each person gets their own agent’s questions. On supported hooks, route a step such as a production deploy to the teammate who approves it. See who answered in the shared record. Includes everything in Agent Pro and 60 shared call minutes a month. |
 
 Missed the push? Pushary can call you and read the request. By default it calls 1 minute after a question, or 30 seconds after an approval for a tool call. You approve it, say no or tell the agent what to do. Calls need a confirmed phone number and work in English, German, French and Dutch. [Phone calls](https://pushary.com/calls?utm_source=github&utm_medium=oss-adapter&utm_campaign=gemini-cli-extension&utm_content=readme) · [Calls for Gemini CLI](https://pushary.com/gemini-cli-phone-call?utm_source=github&utm_medium=oss-adapter&utm_campaign=gemini-cli-extension&utm_content=readme) · [How calls work](https://pushary.com/docs/agents/phone-calls?utm_source=github&utm_medium=oss-adapter&utm_campaign=gemini-cli-extension&utm_content=readme)
 
